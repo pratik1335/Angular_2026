@@ -80,4 +80,11 @@ Sometimes you might want some parameters to be optional in the constructor.
 For example, maybe the quantity has a default value of zero.
 
 If not specified, you can do this by adding a default value in the constructor parameter.
+
+
+So basically, constructors make object creation clean and efficient.
+
+Instead of manually setting each property, you pass the values once and the constructor does all the work.
+
+It also ensures that your objects are properly initialized with all required data from the start.
 */
